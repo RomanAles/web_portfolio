@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Showcase | Portfolio</title>
+    <meta name="description" content="Ready-made programming projects portfolio">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">🧰 <span>Project Showcase</span></a>
+            <nav class="nav">
+                <a href="index.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1>Programming & Robotics Projects</h1>
+                <p class="subtitle">Explore a curated collection of production-ready projects spanning web development, robotics, AI, and embedded systems.</p>
+                <div class="controls">
+                    <input id="searchInput" class="search" type="search" placeholder="Search projects, tech, tags..." aria-label="Search projects">
+                    <div id="tagFilters" class="tags" aria-label="Tag filters"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <div id="projectsGrid" class="grid showcase-grid" aria-live="polite"></div>
+            <div id="emptyState" class="empty" hidden>
+                <p>No projects match your search. Try different keywords or clear filters.</p>
+                <button id="clearFilters" class="btn">Clear filters</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> Project Showcase</span>
+            <a href="#projects" class="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+
+    <script src="assets/js/app.js" defer></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+

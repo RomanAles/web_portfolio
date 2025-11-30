@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Details | Portfolio</title>
+    <meta name="description" content="Project details and description">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">🧰 <span>Project Showcase</span></a>
+            <nav class="nav">
+                <a href="index.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <article class="project-article">
+            <div class="container">
+                <a href="index.html" class="back-link">← Back to Projects</a>
+                <div id="articleContent" class="article-content">
+                    <div class="article-header">
+                        <div class="article-meta">
+                            <div id="articleTags" class="tags"></div>
+                            <span id="articleStack" class="stack"></span>
+                        </div>
+                        <h1 id="articleTitle"></h1>
+                        <p id="articleDescription" class="article-description"></p>
+                    </div>
+                    <div class="article-image">
+                        <img id="articleImage" alt="Project screenshot">
+                    </div>
+                    <div id="articleBody" class="article-body"></div>
+                    <div class="article-actions">
+                        <a id="articleDemo" class="btn" target="_blank" rel="noopener">Live Demo</a>
+                        <a id="articleRepo" class="btn btn-secondary" target="_blank" rel="noopener">View Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> Project Showcase</span>
+            <a href="index.html" class="back-to-top">Back to Projects</a>
+        </div>
+    </footer>
+
+    <script src="assets/js/project.js" defer></script>
+    <script src="assets/js/theme.js" defer></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

@@ -1,0 +1,215 @@
+{
+  "projects": [
+    {
+      "title": "Autonomous Delivery Robot",
+      "description": "AI-powered delivery robot with obstacle avoidance, GPS navigation, and real-time tracking system.",
+      "tags": ["robotics", "python", "ros", "computer-vision", "embedded"],
+      "stack": "ROS2, Python, OpenCV, Raspberry Pi, LIDAR",
+      "demo": "https://example.com/demo/robot",
+      "repo": "https://github.com/yourname/autonomous-delivery-robot",
+      "image": "assets/img/sample-robot.svg",
+      "slug": "autonomous-delivery-robot",
+      "content": "This project implements a fully autonomous delivery robot capable of navigating complex environments, avoiding obstacles, and delivering packages to designated locations. The system uses ROS2 for robot control, computer vision for object detection, and LIDAR sensors for mapping and navigation.\n\n## Key Features\n\n- **Autonomous Navigation**: Advanced path planning algorithms using A* and RRT* for optimal route calculation\n- **Obstacle Avoidance**: Real-time obstacle detection using LIDAR and stereo vision cameras\n- **GPS Integration**: Precise location tracking with RTK-GPS for centimeter-level accuracy\n- **Real-time Monitoring**: Web dashboard for tracking robot status and delivery progress\n- **Safety Systems**: Emergency stop mechanisms and collision avoidance protocols\n\n## Technical Architecture\n\nThe robot's software stack is built on ROS2 (Robot Operating System 2), providing a modular and scalable framework. The perception system combines LIDAR point clouds with camera data using sensor fusion techniques. The navigation stack implements a hybrid A* planner with dynamic obstacle avoidance.\n\n## Hardware Components\n\n- Raspberry Pi 4 as the main computing unit\n- RPLIDAR A3 for 360° scanning\n- Intel RealSense D435 for depth perception\n- Custom motor controllers with encoder feedback\n- 4G LTE module for remote connectivity\n\n## Applications\n\nThis system can be deployed in warehouses, hospitals, campuses, and urban environments for automated package delivery, reducing human labor and increasing efficiency."
+    },
+    {
+      "title": "Next.js SaaS Starter",
+      "description": "Production‑ready SaaS boilerplate with auth, billing, and dashboards.",
+      "tags": ["nextjs", "react", "stripe", "prisma"],
+      "stack": "Next.js, Prisma, Stripe, Tailwind",
+      "demo": "https://example.com/demo/saas",
+      "repo": "https://github.com/yourname/nextjs-saas-starter",
+      "image": "assets/img/sample-saas.svg",
+      "slug": "nextjs-saas-starter",
+      "content": "A comprehensive SaaS starter template built with Next.js 14, featuring authentication, subscription billing, and a complete admin dashboard. This boilerplate provides everything you need to launch a SaaS product quickly.\n\n## Features\n\n- **Authentication**: Secure user authentication with NextAuth.js, supporting email/password and OAuth providers\n- **Subscription Management**: Integrated Stripe billing with support for multiple subscription tiers\n- **Admin Dashboard**: Complete admin interface for user management, analytics, and settings\n- **Database**: Prisma ORM with PostgreSQL for scalable data management\n- **UI Components**: Beautiful, responsive UI built with Tailwind CSS and shadcn/ui\n\n## Tech Stack\n\nThe application uses Next.js 14 with the App Router, providing server-side rendering and API routes. Authentication is handled by NextAuth.js with JWT tokens. Stripe handles all payment processing with webhook support for subscription events.\n\n## Getting Started\n\nClone the repository and install dependencies. Configure your environment variables for database, Stripe, and authentication providers. Run database migrations and start the development server.\n\n## Use Cases\n\nPerfect for startups building subscription-based products, SaaS platforms, or any application requiring user authentication and payment processing."
+    },
+    {
+      "title": "ROS2 Robot Arm Controller",
+      "description": "Precision control system for 6-DOF robotic arm with inverse kinematics and trajectory planning.",
+      "tags": ["robotics", "ros2", "c++", "kinematics", "control"],
+      "stack": "ROS2, C++, MoveIt2, Gazebo",
+      "demo": "https://example.com/demo/arm",
+      "repo": "https://github.com/yourname/ros2-robot-arm",
+      "image": "assets/img/sample-arm.svg",
+      "slug": "ros2-robot-arm-controller",
+      "content": "A sophisticated control system for a 6-degree-of-freedom robotic arm, implementing advanced inverse kinematics algorithms and smooth trajectory planning. The system enables precise manipulation tasks in industrial and research applications.\n\n## Core Capabilities\n\n- **Inverse Kinematics**: Real-time IK solver using numerical methods and geometric approaches\n- **Trajectory Planning**: Smooth motion planning with collision avoidance using MoveIt2\n- **Force Control**: Compliant control for delicate manipulation tasks\n- **Simulation**: Full Gazebo simulation environment for testing and development\n- **Vision Integration**: Computer vision pipeline for object detection and pose estimation\n\n## Control Architecture\n\nThe system uses ROS2 for distributed computing, with separate nodes for kinematics, planning, and control. The inverse kinematics solver implements both analytical and numerical methods, automatically selecting the best approach based on the arm configuration.\n\n## Applications\n\n- Industrial automation and assembly\n- Laboratory automation\n- Educational robotics\n- Research in manipulation and grasping\n- Pick and place operations\n\n## Performance\n\nThe controller achieves sub-millimeter positioning accuracy with smooth trajectories. Real-time performance is maintained at 100Hz control loop frequency."
+    },
+    {
+      "title": "FastAPI Clean Template",
+      "description": "API template with JWT auth, pydantic models, and testing setup.",
+      "tags": ["python", "fastapi", "jwt", "sqlalchemy"],
+      "stack": "FastAPI, SQLAlchemy, Alembic, Pytest",
+      "demo": "https://example.com/demo/fastapi",
+      "repo": "https://github.com/yourname/fastapi-clean-template",
+      "image": "assets/img/sample-api.svg",
+      "slug": "fastapi-clean-template",
+      "content": "A production-ready FastAPI template following best practices for modern Python web development. Includes authentication, database management, testing, and deployment configurations.\n\n## Features\n\n- **FastAPI Framework**: High-performance async API with automatic OpenAPI documentation\n- **JWT Authentication**: Secure token-based authentication with refresh token support\n- **Database**: SQLAlchemy ORM with Alembic migrations for database version control\n- **Validation**: Pydantic models for request/response validation and serialization\n- **Testing**: Comprehensive test suite with pytest and test coverage reporting\n- **Docker**: Containerized deployment with Docker and Docker Compose\n\n## Architecture\n\nThe application follows a clean architecture pattern with separation of concerns: routes, services, models, and repositories. Dependency injection is used throughout for testability and maintainability.\n\n## API Design\n\nRESTful API design with proper HTTP status codes, error handling, and response formatting. Automatic API documentation is generated using OpenAPI/Swagger.\n\n## Security\n\n- Password hashing with bcrypt\n- JWT token expiration and refresh\n- CORS configuration\n- Input validation and sanitization\n- SQL injection prevention through ORM\n\n## Deployment\n\nReady for deployment on cloud platforms like AWS, Google Cloud, or Heroku. Includes CI/CD pipeline examples and production configuration templates."
+    },
+    {
+      "title": "Autonomous Drone Swarm",
+      "description": "Coordinated multi-drone system for search and rescue operations with real-time communication.",
+      "tags": ["robotics", "drones", "python", "computer-vision", "swarm"],
+      "stack": "PX4, MAVLink, OpenCV, Python, ROS",
+      "demo": "https://example.com/demo/swarm",
+      "repo": "https://github.com/yourname/drone-swarm",
+      "image": "assets/img/sample-drone.svg",
+      "slug": "autonomous-drone-swarm",
+      "content": "A sophisticated swarm robotics system coordinating multiple autonomous drones for collaborative tasks. The system enables coordinated flight, distributed sensing, and collaborative decision-making.\n\n## Swarm Intelligence\n\n- **Formation Flying**: Maintains precise formations using consensus algorithms\n- **Distributed Sensing**: Combines sensor data from all drones for comprehensive coverage\n- **Task Allocation**: Dynamic task assignment based on drone capabilities and positions\n- **Collision Avoidance**: Real-time collision prevention using distributed algorithms\n- **Communication**: Mesh networking for robust inter-drone communication\n\n## Use Cases\n\n- Search and rescue operations in disaster areas\n- Agricultural monitoring and crop analysis\n- Infrastructure inspection\n- Environmental monitoring\n- Aerial mapping and surveying\n\n## Technical Implementation\n\nThe system uses PX4 autopilot firmware with custom swarm control algorithms. MAVLink protocol handles communication between ground control and drones. Computer vision algorithms process camera feeds for object detection and tracking.\n\n## Safety Features\n\n- Geofencing to prevent drones from leaving designated areas\n- Emergency landing protocols\n- Battery monitoring and automatic return-to-base\n- Redundant communication systems\n- Fail-safe mechanisms for communication loss"
+    },
+    {
+      "title": "Data Dashboard Kit",
+      "description": "Interactive analytics dashboard with charts and CSV uploader.",
+      "tags": ["typescript", "vite", "charts", "d3"],
+      "stack": "Vite, TypeScript, D3, ECharts",
+      "demo": "https://example.com/demo/dashboard",
+      "repo": "https://github.com/yourname/data-dashboard-kit",
+      "image": "assets/img/sample-dashboard.svg",
+      "slug": "data-dashboard-kit",
+      "content": "A powerful, customizable data visualization dashboard built with modern web technologies. Perfect for analytics, business intelligence, and data exploration.\n\n## Visualization Features\n\n- **Interactive Charts**: Multiple chart types including line, bar, pie, scatter, and heatmaps\n- **Real-time Updates**: WebSocket support for live data streaming\n- **Data Import**: CSV, JSON, and Excel file upload with automatic parsing\n- **Customizable**: Theme customization and chart configuration options\n- **Responsive**: Works seamlessly on desktop, tablet, and mobile devices\n\n## Chart Libraries\n\n- **D3.js**: Custom visualizations and advanced data manipulation\n- **ECharts**: High-performance charts with rich interactions\n- **Chart.js**: Simple, clean charts for quick visualizations\n\n## Data Processing\n\nClient-side data processing with Web Workers for handling large datasets without blocking the UI. Built-in data transformation functions for filtering, aggregation, and statistical analysis.\n\n## Export Capabilities\n\nExport visualizations as PNG, SVG, or PDF. Share dashboards via URL parameters or embed in other applications.\n\n## Use Cases\n\n- Business analytics dashboards\n- IoT data monitoring\n- Financial data visualization\n- Scientific data analysis\n- Real-time monitoring systems"
+    },
+    {
+      "title": "Embedded IoT Sensor Network",
+      "description": "Distributed sensor network with edge computing capabilities for environmental monitoring.",
+      "tags": ["embedded", "iot", "c++", "sensors", "edge-computing"],
+      "stack": "ESP32, C++, MQTT, InfluxDB, Grafana",
+      "demo": "https://example.com/demo/iot",
+      "repo": "https://github.com/yourname/iot-sensor-network",
+      "image": "assets/img/sample-iot.svg",
+      "slug": "embedded-iot-sensor-network",
+      "content": "A comprehensive IoT system for distributed environmental monitoring with edge computing capabilities. The network collects data from multiple sensor nodes and processes it both locally and in the cloud.\n\n## Sensor Capabilities\n\n- **Environmental Sensors**: Temperature, humidity, air quality, light levels\n- **Motion Detection**: PIR sensors for occupancy detection\n- **Air Quality**: CO2, PM2.5, and VOC monitoring\n- **Weather**: Wind speed, rainfall, barometric pressure\n\n## Edge Computing\n\nEach sensor node runs lightweight processing algorithms to reduce data transmission and enable local decision-making. Data is aggregated and filtered before transmission to reduce bandwidth usage.\n\n## Communication\n\n- **MQTT Protocol**: Lightweight messaging for IoT devices\n- **WiFi & LoRa**: Dual communication modes for different range requirements\n- **Mesh Networking**: Self-organizing network topology for extended coverage\n\n## Data Pipeline\n\nSensor data flows through MQTT brokers to InfluxDB time-series database. Grafana provides visualization and alerting. Machine learning models can be deployed for anomaly detection and predictive analytics.\n\n## Applications\n\n- Smart building management\n- Agricultural monitoring\n- Industrial IoT\n- Environmental research\n- Smart city infrastructure"
+    },
+    {
+      "title": "Computer Vision Pipeline",
+      "description": "Real-time object detection and tracking system with deep learning models.",
+      "tags": ["python", "computer-vision", "deep-learning", "opencv", "yolo"],
+      "stack": "Python, PyTorch, OpenCV, YOLOv8, TensorRT",
+      "demo": "https://example.com/demo/vision",
+      "repo": "https://github.com/yourname/vision-pipeline",
+      "image": "assets/img/sample-vision.svg",
+      "slug": "computer-vision-pipeline",
+      "content": "A high-performance computer vision pipeline for real-time object detection, tracking, and analysis. Optimized for both accuracy and speed, suitable for robotics, surveillance, and automation applications.\n\n## Detection Capabilities\n\n- **Object Detection**: YOLOv8 model for detecting 80+ object classes\n- **Face Recognition**: Real-time face detection and identification\n- **Pose Estimation**: Human pose detection for activity recognition\n- **Semantic Segmentation**: Pixel-level classification for scene understanding\n\n## Performance Optimization\n\n- **TensorRT**: GPU acceleration for NVIDIA hardware\n- **Model Quantization**: INT8 quantization for edge devices\n- **Batch Processing**: Efficient batch inference for multiple streams\n- **Multi-threading**: Parallel processing for real-time performance\n\n## Tracking Algorithms\n\nImplements multiple tracking algorithms including DeepSORT, ByteTrack, and custom Kalman filter-based trackers. Maintains object identities across frames with occlusion handling.\n\n## Integration\n\nDesigned for easy integration with robotics systems, surveillance cameras, and embedded devices. Provides REST API and ROS2 interfaces for different use cases.\n\n## Applications\n\n- Autonomous vehicle perception\n- Security and surveillance\n- Industrial quality control\n- Sports analytics\n- Augmented reality"
+    },
+    {
+      "title": "React E-Commerce Platform",
+      "description": "Full-featured e-commerce platform with shopping cart, payment integration, and admin dashboard.",
+      "tags": ["react", "typescript", "redux", "stripe", "nodejs"],
+      "stack": "React, TypeScript, Redux Toolkit, Node.js, Stripe, MongoDB",
+      "demo": "https://example.com/demo/ecommerce",
+      "repo": "https://github.com/yourname/react-ecommerce",
+      "image": "assets/img/sample-ecommerce.svg",
+      "slug": "react-ecommerce-platform",
+      "content": "A modern, full-stack e-commerce solution built with React and Node.js. Features a complete shopping experience with product catalog, cart management, secure checkout, and comprehensive admin tools.\n\n## Key Features\n\n- **Product Management**: Rich product catalog with categories, filters, and search\n- **Shopping Cart**: Persistent cart with local storage and user accounts\n- **Payment Processing**: Secure Stripe integration for credit cards and digital wallets\n- **User Authentication**: JWT-based auth with email verification\n- **Order Management**: Complete order tracking and history\n- **Admin Dashboard**: Product management, order processing, and analytics\n\n## Frontend Architecture\n\nBuilt with React 18 and TypeScript for type safety. Redux Toolkit manages global state, while React Query handles server state and caching. Responsive design using Tailwind CSS.\n\n## Backend Services\n\nNode.js/Express REST API with MongoDB for data persistence. Implements rate limiting, input validation, and error handling. File upload for product images using cloud storage.\n\n## Security Features\n\n- HTTPS enforcement\n- CSRF protection\n- SQL injection prevention\n- XSS sanitization\n- Secure password hashing\n- Payment data encryption\n\n## Performance\n\n- Code splitting and lazy loading\n- Image optimization and CDN\n- Database indexing\n- Redis caching\n- API response compression"
+    },
+    {
+      "title": "Vue.js Task Management App",
+      "description": "Collaborative task management application with real-time updates and team workspaces.",
+      "tags": ["vue", "javascript", "websocket", "firebase", "pwa"],
+      "stack": "Vue 3, Composition API, Firebase, WebSockets, PWA",
+      "demo": "https://example.com/demo/taskmanager",
+      "repo": "https://github.com/yourname/vue-task-manager",
+      "image": "assets/img/sample-task.svg",
+      "slug": "vue-task-management-app",
+      "content": "A collaborative task management application built with Vue.js 3, featuring real-time synchronization, team workspaces, and offline support through Progressive Web App technology.\n\n## Core Functionality\n\n- **Task Management**: Create, assign, and track tasks with due dates and priorities\n- **Team Collaboration**: Multiple workspaces with role-based permissions\n- **Real-time Sync**: WebSocket integration for instant updates across clients\n- **File Attachments**: Upload and share files with tasks\n- **Notifications**: In-app and email notifications for task updates\n- **Offline Mode**: PWA support for working without internet connection\n\n## Technology Stack\n\nVue 3 with Composition API provides reactive, maintainable code. Firebase handles authentication and real-time database. WebSockets enable live collaboration features.\n\n## User Experience\n\n- Drag-and-drop task organization\n- Kanban board view\n- Calendar integration\n- Advanced filtering and search\n- Dark mode support\n- Mobile-responsive design\n\n## Progressive Web App\n\nInstallable on mobile and desktop devices. Service workers enable offline functionality with background sync when connection is restored.\n\n## Use Cases\n\nPerfect for small teams, project management, personal task tracking, and collaborative work environments."
+    },
+    {
+      "title": "Node.js Microservices Architecture",
+      "description": "Scalable microservices system with API gateway, service discovery, and distributed tracing.",
+      "tags": ["nodejs", "microservices", "docker", "kubernetes", "redis"],
+      "stack": "Node.js, Express, Docker, Kubernetes, Redis, RabbitMQ",
+      "demo": "https://example.com/demo/microservices",
+      "repo": "https://github.com/yourname/node-microservices",
+      "image": "assets/img/sample-microservices.svg",
+      "slug": "nodejs-microservices-architecture",
+      "content": "A production-ready microservices architecture demonstrating best practices for building scalable, distributed systems. Includes service discovery, API gateway, and comprehensive monitoring.\n\n## Architecture Components\n\n- **API Gateway**: Single entry point with routing, load balancing, and authentication\n- **Service Discovery**: Automatic service registration and health checking\n- **Message Queue**: RabbitMQ for asynchronous communication between services\n- **Caching Layer**: Redis for distributed caching and session management\n- **Database**: Each service with its own database (polyglot persistence)\n\n## Microservices\n\n- User Service: Authentication and user management\n- Product Service: Product catalog and inventory\n- Order Service: Order processing and fulfillment\n- Payment Service: Payment processing integration\n- Notification Service: Email and SMS notifications\n\n## Containerization\n\nAll services containerized with Docker. Kubernetes manifests included for orchestration. Helm charts for easy deployment.\n\n## Observability\n\n- Distributed tracing with Jaeger\n- Centralized logging with ELK stack\n- Metrics collection with Prometheus\n- Health check endpoints\n\n## Scalability\n\nHorizontal scaling support. Auto-scaling based on metrics. Load balancing across service instances. Database replication and sharding strategies."
+    },
+    {
+      "title": "Python Machine Learning Pipeline",
+      "description": "End-to-end ML pipeline for model training, evaluation, and deployment with MLOps practices.",
+      "tags": ["python", "machine-learning", "tensorflow", "mlops", "docker"],
+      "stack": "Python, TensorFlow, Scikit-learn, MLflow, Docker, FastAPI",
+      "demo": "https://example.com/demo/ml-pipeline",
+      "repo": "https://github.com/yourname/ml-pipeline",
+      "image": "assets/img/sample-ml.svg",
+      "slug": "python-machine-learning-pipeline",
+      "content": "A comprehensive machine learning pipeline that automates the entire ML workflow from data preprocessing to model deployment. Includes experiment tracking, model versioning, and serving infrastructure.\n\n## Pipeline Stages\n\n- **Data Ingestion**: Automated data collection and validation\n- **Preprocessing**: Feature engineering and data transformation\n- **Training**: Model training with hyperparameter optimization\n- **Evaluation**: Comprehensive model evaluation and validation\n- **Deployment**: Model serving with REST API and batch prediction\n\n## ML Frameworks\n\nSupports TensorFlow, PyTorch, and Scikit-learn. Automated hyperparameter tuning with Optuna. Model ensembling capabilities.\n\n## MLOps Features\n\n- **Experiment Tracking**: MLflow for tracking experiments and metrics\n- **Model Registry**: Version control and model management\n- **CI/CD**: Automated testing and deployment pipelines\n- **Monitoring**: Model performance monitoring in production\n- **A/B Testing**: Framework for comparing model versions\n\n## Model Serving\n\nFastAPI-based REST API for real-time predictions. Batch prediction jobs for large datasets. Model explainability with SHAP values.\n\n## Use Cases\n\n- Predictive analytics\n- Recommendation systems\n- Computer vision applications\n- Natural language processing\n- Time series forecasting"
+    },
+    {
+      "title": "Flutter Mobile Banking App",
+      "description": "Secure mobile banking application with biometric authentication and transaction management.",
+      "tags": ["flutter", "dart", "mobile", "firebase", "biometrics"],
+      "stack": "Flutter, Dart, Firebase, REST API, Biometric Auth",
+      "demo": "https://example.com/demo/banking",
+      "repo": "https://github.com/yourname/flutter-banking",
+      "image": "assets/img/sample-mobile.svg",
+      "slug": "flutter-mobile-banking-app",
+      "content": "A secure, feature-rich mobile banking application built with Flutter. Provides a native experience on both iOS and Android with modern UI/UX and robust security features.\n\n## Core Features\n\n- **Account Management**: View balances, transaction history, and account details\n- **Money Transfers**: Send money to contacts or bank accounts\n- **Bill Payments**: Pay utilities and manage recurring payments\n- **Card Management**: Virtual and physical card controls\n- **Investment Tracking**: Portfolio management and market data\n- **Budgeting Tools**: Expense tracking and financial insights\n\n## Security\n\n- Biometric authentication (Face ID, Touch ID, Fingerprint)\n- Two-factor authentication\n- End-to-end encryption\n- Secure key storage\n- Transaction monitoring and alerts\n- Fraud detection\n\n## User Experience\n\n- Smooth animations and transitions\n- Dark mode support\n- Accessibility features\n- Offline mode for viewing cached data\n- Push notifications for transactions\n\n## Technology\n\nFlutter provides cross-platform development with a single codebase. Firebase handles backend services. RESTful API integration for banking operations.\n\n## Platform Support\n\nNative performance on iOS and Android. Responsive design for tablets. Web version available."
+    },
+    {
+      "title": "Unity Game Engine Project",
+      "description": "2D platformer game with physics, animations, and multiplayer support built in Unity.",
+      "tags": ["unity", "csharp", "game-development", "multiplayer", "2d"],
+      "stack": "Unity, C#, Photon Network, Spine Animation",
+      "demo": "https://example.com/demo/game",
+      "repo": "https://github.com/yourname/unity-platformer",
+      "image": "assets/img/sample-game.svg",
+      "slug": "unity-game-engine-project",
+      "content": "A polished 2D platformer game developed in Unity, featuring smooth character movement, engaging gameplay mechanics, and online multiplayer capabilities.\n\n## Game Features\n\n- **Character Movement**: Responsive controls with jumping, dashing, and wall-climbing\n- **Level Design**: Multiple levels with increasing difficulty\n- **Enemy AI**: Intelligent enemy behaviors and pathfinding\n- **Collectibles**: Coins, power-ups, and secret items\n- **Multiplayer**: Online co-op and competitive modes\n- **Achievements**: Unlockable achievements and leaderboards\n\n## Game Mechanics\n\n- Physics-based movement with custom controller\n- Parallax scrolling backgrounds\n- Particle effects for visual feedback\n- Sound effects and background music\n- Save system for progress tracking\n\n## Multiplayer\n\nPhoton Network integration for real-time multiplayer. Supports up to 4 players in co-op mode. Competitive leaderboards.\n\n## Development Tools\n\n- Unity Editor scripts for level design\n- Custom animation system\n- State machine for character behavior\n- Object pooling for performance\n\n## Platforms\n\nDeployable to PC, Mac, iOS, Android, and WebGL. Cross-platform multiplayer support."
+    },
+    {
+      "title": "Blockchain Voting System",
+      "description": "Decentralized voting platform using blockchain technology for transparency and security.",
+      "tags": ["blockchain", "solidity", "web3", "ethereum", "smart-contracts"],
+      "stack": "Solidity, Web3.js, React, Ethereum, IPFS",
+      "demo": "https://example.com/demo/voting",
+      "repo": "https://github.com/yourname/blockchain-voting",
+      "image": "assets/img/sample-blockchain.svg",
+      "slug": "blockchain-voting-system",
+      "content": "A transparent, secure voting system built on Ethereum blockchain. Ensures vote integrity, prevents tampering, and provides public verifiability through smart contracts.\n\n## Blockchain Features\n\n- **Smart Contracts**: Solidity contracts for vote management\n- **Decentralization**: No single point of failure\n- **Transparency**: All votes recorded on public blockchain\n- **Immutability**: Votes cannot be altered after casting\n- **Anonymity**: Voter privacy while maintaining transparency\n\n## Voting Process\n\n1. Voter registration with identity verification\n2. Ballot creation and deployment\n3. Secure vote casting with cryptographic proof\n4. Real-time vote counting\n5. Public verification of results\n\n## Security Measures\n\n- Cryptographic hashing for vote integrity\n- Zero-knowledge proofs for privacy\n- Multi-signature wallet for administration\n- Time-locked voting periods\n- Audit trail for all operations\n\n## Frontend\n\nReact-based web interface with Web3.js for blockchain interaction. MetaMask integration for wallet connection. Real-time vote tracking and visualization.\n\n## Use Cases\n\n- Organizational voting\n- Governance decisions\n- Polls and surveys\n- Election systems\n- DAO governance"
+    },
+    {
+      "title": "DevOps CI/CD Pipeline",
+      "description": "Automated CI/CD pipeline with testing, building, and deployment to cloud infrastructure.",
+      "tags": ["devops", "ci-cd", "jenkins", "docker", "kubernetes"],
+      "stack": "Jenkins, Docker, Kubernetes, Terraform, AWS",
+      "demo": "https://example.com/demo/cicd",
+      "repo": "https://github.com/yourname/devops-pipeline",
+      "image": "assets/img/sample-devops.svg",
+      "slug": "devops-cicd-pipeline",
+      "content": "A complete DevOps pipeline automating software delivery from code commit to production deployment. Includes infrastructure as code, automated testing, and monitoring.\n\n## Pipeline Stages\n\n- **Source Control**: Git integration with branch protection\n- **Build**: Automated compilation and artifact creation\n- **Test**: Unit, integration, and end-to-end testing\n- **Security Scan**: Vulnerability scanning and dependency checks\n- **Deploy**: Automated deployment to staging and production\n\n## Infrastructure\n\n- **Infrastructure as Code**: Terraform for cloud resource management\n- **Containerization**: Docker for consistent environments\n- **Orchestration**: Kubernetes for container management\n- **Cloud**: AWS/GCP/Azure support\n\n## Automation Tools\n\n- Jenkins for CI/CD orchestration\n- SonarQube for code quality\n- Selenium for automated testing\n- Prometheus for monitoring\n- Grafana for visualization\n\n## Deployment Strategies\n\n- Blue-green deployments\n- Canary releases\n- Rolling updates\n- Feature flags\n\n## Monitoring\n\n- Application performance monitoring\n- Log aggregation\n- Alert management\n- Health checks\n- Cost tracking"
+    },
+    {
+      "title": "GraphQL API Server",
+      "description": "Type-safe GraphQL API with subscriptions, authentication, and real-time updates.",
+      "tags": ["graphql", "typescript", "apollo", "postgresql", "websocket"],
+      "stack": "GraphQL, Apollo Server, TypeScript, PostgreSQL, Prisma",
+      "demo": "https://example.com/demo/graphql",
+      "repo": "https://github.com/yourname/graphql-server",
+      "image": "assets/img/sample-graphql.svg",
+      "slug": "graphql-api-server",
+      "content": "A modern GraphQL API server built with TypeScript and Apollo Server. Features type-safe schema, real-time subscriptions, and comprehensive tooling for API development.\n\n## GraphQL Features\n\n- **Type System**: Strongly typed schema with TypeScript\n- **Queries**: Flexible data fetching with field selection\n- **Mutations**: Secure data modification operations\n- **Subscriptions**: Real-time updates via WebSocket\n- **Federation**: Support for federated schemas\n\n## Server Architecture\n\nApollo Server provides production-ready GraphQL server. Prisma ORM for type-safe database access. PostgreSQL for reliable data storage.\n\n## Developer Experience\n\n- GraphQL Playground for API exploration\n- Automatic schema generation\n- TypeScript code generation\n- Comprehensive error handling\n- Request validation\n\n## Performance\n\n- Query batching and caching\n- DataLoader for N+1 problem prevention\n- Query complexity analysis\n- Response compression\n- Connection pooling\n\n## Security\n\n- Authentication with JWT\n- Role-based authorization\n- Rate limiting\n- Input sanitization\n- Schema introspection control"
+    },
+    {
+      "title": "Rust System Programming Tool",
+      "description": "High-performance system utility written in Rust with memory safety and concurrency.",
+      "tags": ["rust", "systems-programming", "cli", "performance", "concurrency"],
+      "stack": "Rust, Tokio, CLI Framework, Async Runtime",
+      "demo": "https://example.com/demo/rust-tool",
+      "repo": "https://github.com/yourname/rust-system-tool",
+      "image": "assets/img/sample-rust.svg",
+      "slug": "rust-system-programming-tool",
+      "content": "A high-performance system utility demonstrating Rust's strengths in systems programming. Features memory safety, zero-cost abstractions, and excellent concurrency support.\n\n## Core Capabilities\n\n- **File Processing**: Fast file operations with async I/O\n- **Network Operations**: Efficient network programming with Tokio\n- **Concurrency**: Safe concurrent programming with async/await\n- **Memory Safety**: No garbage collector, zero-cost abstractions\n- **Performance**: Near C/C++ performance with safety guarantees\n\n## Rust Features\n\n- Ownership system prevents memory leaks\n- Pattern matching for elegant control flow\n- Traits for flexible code organization\n- Cargo for dependency management\n- Comprehensive error handling\n\n## Use Cases\n\n- System utilities\n- Network services\n- Embedded systems\n- WebAssembly compilation\n- Performance-critical applications\n\n## Development\n\n- Strong type system catches errors at compile time\n- Excellent tooling with rustc and cargo\n- Rich ecosystem of crates\n- Cross-platform support\n- Documentation generation"
+    },
+    {
+      "title": "Go REST API Framework",
+      "description": "Lightweight, high-performance REST API framework built with Go and Gin.",
+      "tags": ["go", "golang", "rest-api", "gin", "microservices"],
+      "stack": "Go, Gin Framework, GORM, PostgreSQL, Docker",
+      "demo": "https://example.com/demo/go-api",
+      "repo": "https://github.com/yourname/go-rest-api",
+      "image": "assets/img/sample-go.svg",
+      "slug": "go-rest-api-framework",
+      "content": "A production-ready REST API framework built with Go, showcasing the language's strengths in building fast, concurrent web services. Perfect for microservices and high-throughput APIs.\n\n## Framework Features\n\n- **Gin Router**: Fast HTTP router with middleware support\n- **Database ORM**: GORM for database operations\n- **Validation**: Request validation and error handling\n- **Logging**: Structured logging with context\n- **Testing**: Comprehensive test suite\n\n## Go Advantages\n\n- **Performance**: Compiled language with fast execution\n- **Concurrency**: Goroutines for efficient concurrent operations\n- **Simplicity**: Clean syntax and easy to learn\n- **Standard Library**: Rich standard library for common tasks\n- **Cross-Platform**: Single binary deployment\n\n## API Features\n\n- RESTful endpoints\n- JSON request/response\n- Middleware chain\n- Error handling\n- Rate limiting\n- CORS support\n\n## Database\n\nPostgreSQL with GORM for type-safe queries. Migration support. Connection pooling. Transaction management.\n\n## Deployment\n\nDocker containerization. Kubernetes manifests. Health check endpoints. Graceful shutdown."
+    }
+  ]
+}
+
+

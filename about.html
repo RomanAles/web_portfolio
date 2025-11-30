@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us | Project Showcase</title>
+    <meta name="description" content="Learn about our company and mission">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">🧰 <span>Project Showcase</span></a>
+            <nav class="nav">
+                <a href="index.html">Projects</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>About TechInnovate Solutions</h1>
+                <p class="subtitle">Pioneering the future of technology through innovation and excellence</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-main">
+                        <h2>Our Mission</h2>
+                        <p>At TechInnovate Solutions, we are dedicated to creating cutting-edge technology solutions that solve real-world problems. Our team of passionate engineers, developers, and researchers work tirelessly to push the boundaries of what's possible in software development, robotics, and artificial intelligence.</p>
+
+                        <h2>What We Do</h2>
+                        <p>We specialize in developing production-ready projects across multiple domains:</p>
+                        <ul>
+                            <li><strong>Robotics & Automation</strong>: Autonomous systems, robotic arms, drone swarms, and IoT sensor networks</li>
+                            <li><strong>Web Development</strong>: Modern SaaS applications, APIs, and full-stack solutions</li>
+                            <li><strong>Computer Vision & AI</strong>: Deep learning models, object detection, and intelligent systems</li>
+                            <li><strong>Embedded Systems</strong>: IoT devices, sensor networks, and edge computing solutions</li>
+                        </ul>
+
+                        <h2>Our Approach</h2>
+                        <p>We believe in open-source collaboration and knowledge sharing. All our projects are built with best practices, clean architecture, and comprehensive documentation. We focus on creating solutions that are not just functional, but also maintainable, scalable, and educational.</p>
+
+                        <h2>Why Choose Us</h2>
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <h3>🚀 Innovation First</h3>
+                                <p>We stay at the forefront of technology, constantly exploring new frameworks, tools, and methodologies.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>📚 Well Documented</h3>
+                                <p>Every project includes comprehensive documentation, making it easy to understand and extend.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>🔧 Production Ready</h3>
+                                <p>Our projects are built with production standards, including testing, error handling, and deployment guides.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>🤝 Community Driven</h3>
+                                <p>We actively engage with the developer community, contributing to open-source and sharing knowledge.</p>
+                            </div>
+                        </div>
+
+                        <h2>Our Expertise</h2>
+                        <p>Our team brings together expertise in:</p>
+                        <ul>
+                            <li>Python, JavaScript/TypeScript, C++, and modern programming languages</li>
+                            <li>ROS2, robotics frameworks, and embedded systems</li>
+                            <li>Next.js, React, FastAPI, and modern web frameworks</li>
+                            <li>Machine learning, computer vision, and AI technologies</li>
+                            <li>Cloud infrastructure, DevOps, and deployment automation</li>
+                        </ul>
+
+                        <h2>Get Involved</h2>
+                        <p>We welcome collaboration, contributions, and feedback. Whether you're looking to use our projects, contribute improvements, or collaborate on new initiatives, we'd love to hear from you. Check out our <a href="contact.html">contact page</a> to get in touch!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> Project Showcase</span>
+            <a href="index.html" class="back-to-top">Back to Projects</a>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js" defer></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+

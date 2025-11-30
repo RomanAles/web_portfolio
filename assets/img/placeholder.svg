@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="100%" stop-color="#4aa9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0f1117"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#11131a" stroke="#2a2f3a"/>
+  <circle cx="210" cy="315" r="110" fill="url(#g)" opacity="0.25"/>
+  <circle cx="990" cy="240" r="160" fill="url(#g)" opacity="0.2"/>
+  <text x="600" y="330" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="40" fill="#e6e8ee">Project Screenshot</text>
+</svg>
+
+
